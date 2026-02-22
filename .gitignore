@@ -1,0 +1,149 @@
+# Node.js Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Test Results & Reports
+test-results/
+allure-results/
+allure-report/
+mochawesome-report/
+junit-results/
+*.xml
+*.json.log
+
+# Logs
+logs/
+*.log
+log/
+*.log.*
+
+# WebdriverIO
+wdio-*.log
+.wdio-*
+chromedriver.log
+geckodriver.log
+selenium-debug.log
+
+# Coverage Reports
+coverage/
+.nyc_output/
+*.lcov
+
+# Environment Variables & Credentials
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+config.local.js
+
+# BrowserStack
+browserstack.err
+.browserstack/
+
+# Mobile Applications (optional - uncomment if you want to ignore app binaries)
+# apps/*.apk
+# apps/*.ipa
+# apps/*.app
+# *.apk
+# *.ipa
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# Operating System Files
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+.cache/
+
+# Screenshots & Videos
+screenshots/
+videos/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.webm
+
+# Build & Distribution
+dist/
+build/
+out/
+*.tgz
+
+# Backup Files
+*.bak
+*.backup
+*.old
+*_backup.*
+
+# Performance Metrics
+key-metrics.json
+performance-report/
+
+# Miscellaneous
+.npmrc
+.yarnrc
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
